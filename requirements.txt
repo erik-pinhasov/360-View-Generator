@@ -1,0 +1,7 @@
+rembg[cli] 
+pillow 
+opencv-python 
+numpy
+onnxruntime
+imageio 
+imageio-ffmpeg

@@ -1,0 +1,38 @@
+/* Must match FRAME_SIZE from your Python script (e.g., 500px) */
+:root {
+    --viewer-size: 500px; 
+}
+
+.viewer-wrapper {
+    width: var(--viewer-size);
+    height: var(--viewer-size);
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+    cursor: grab;
+    touch-action: none; /* Prevents mobile scrolling while dragging */
+    user-select: none; /* Prevents text selection */
+}
+
+.viewer-wrapper:active { 
+    cursor: grabbing; 
+}
+
+.product-image-display {
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+}
+
+.instruction {
+    position: absolute; 
+    bottom: 20px; 
+    width: 100%; 
+    text-align: center;
+    color: #ccc; 
+    pointer-events: none;
+    font-family: sans-serif;
+}
